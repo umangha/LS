@@ -1,3 +1,7 @@
 {
+  "cssTheme": "Obsidian gruvbox",
+  "enabledCssSnippets": [
+    "yujan-heading-BI-HR"
+  ],
   "showRibbon": true
 }

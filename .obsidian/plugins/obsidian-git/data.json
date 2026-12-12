@@ -1,9 +1,9 @@
 {
-  "commitMessage": "msg\n{{date}}",
-  "autoCommitMessage": "{{date}}\n{{numFiles}}",
+  "commitMessage": "\n{{date}}",
+  "autoCommitMessage": " Commit: {{date}}\nChanges : {{numFiles}} ",
   "commitMessageScript": "",
   "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
-  "autoSaveInterval": 720,
+  "autoSaveInterval": 1440,
   "autoPushInterval": 0,
   "autoPullInterval": 0,
   "autoPullOnBoot": false,
@@ -24,7 +24,7 @@
   "mergeStrategy": "none",
   "customMessageOnAutoBackup": false,
   "autoBackupAfterFileChange": false,
-  "treeStructure": false,
+  "treeStructure": true,
   "gitServerPasswordSecret": "",
   "refreshSourceControl": true,
   "basePath": "",
@@ -35,7 +35,7 @@
   "refreshSourceControlTimer": 7000,
   "showBranchStatusBar": true,
   "conflictResolutionMode": "both",
-  "setLastSaveToLastCommit": false,
+  "setLastSaveToLastCommit": true,
   "submoduleRecurseCheckout": false,
   "gitDir": "",
   "showFileMenu": true,
@@ -70,6 +70,7 @@
     },
     "textColorCss": "var(--text-muted)",
     "ignoreWhitespace": false,
+    "gutterSpacingFallbackLength": 5,
     "lastShownAuthorDisplay": "initials",
     "lastShownDateTimeFormatOptions": "date"
   }

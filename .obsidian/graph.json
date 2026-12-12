@@ -5,11 +5,7 @@
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-<<<<<<< HEAD
   "collapse-color-groups": false,
-=======
-  "collapse-color-groups": true,
->>>>>>> fbae0810cd2ec091eed289111563dc138b855190
   "colorGroups": [],
   "collapse-display": true,
   "showArrow": false,
@@ -21,11 +17,6 @@
   "repelStrength": 10,
   "linkStrength": 1,
   "linkDistance": 250,
-<<<<<<< HEAD
   "scale": 0.058817092071896185,
   "close": true
-=======
-  "scale": 1,
-  "close": false
->>>>>>> fbae0810cd2ec091eed289111563dc138b855190
 }

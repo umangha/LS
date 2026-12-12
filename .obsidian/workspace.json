@@ -25,22 +25,52 @@
             }
           },
           {
-            "id": "1a59271b5abdccaf",
+            "id": "0f6ec9221cc585d0",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "01-Units/01-Paper I/04-DBMS and Design/04-DBMS and Design.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "04-DBMS and Design"
+            }
+          },
+          {
+            "id": "a3fedafb327203ef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/4.9 Relational Database Design.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "4.9 Relational Database Design"
+            }
+          },
+          {
+            "id": "727fe51dbeb28900",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Keys in DBMS.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Keys in DBMS"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -125,7 +155,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Keys in DBMS.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -140,8 +170,8 @@
             "state": {
               "type": "advanced-tables-toolbar",
               "state": {},
-              "icon": "lucide-ghost",
-              "title": "advanced-tables-toolbar"
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
             }
           },
           {
@@ -191,20 +221,6 @@
               "icon": "links-coming-in",
               "title": "Backlinks"
             }
-          },
-          {
-            "id": "8ba424f57b1242d9",
-            "type": "leaf",
-            "state": {
-              "type": "all-properties",
-              "state": {
-                "sortOrder": "frequency",
-                "showSearch": false,
-                "searchQuery": ""
-              },
-              "icon": "lucide-archive",
-              "title": "All properties"
-            }
           }
         ]
       }
@@ -221,46 +237,32 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "command-palette:Open command palette": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
       "oz-clear-unused-images:Clear Unused Images": false,
       "obsidian-git:Open Git source control": false,
-      "header-enhancer:Header Enhancer": false,
-      "vscode-editor:Create Code File": false
+      "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "1a59271b5abdccaf",
+  "active": "09b920776c3dde42",
   "lastOpenFiles": [
-    "SAMPLE PASTE.md",
-    "README.md",
-    "02-Old Questions/Old Questions.md",
-    "01-Units/01-Units.md",
-    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS and Design.md",
-    "01-Units/01-Paper I/01-Paper I.md",
-    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Cardinality-Degree of Relationship.md",
-    "Img/Nestings- HTML DOM.png",
-    "Img",
-    "INDEX.md",
-    "FS/FS-md/Structure of HTML.md",
-    "FS/FS-md/Nesting.md",
-    "FS/FS-md/Input Attributes.md",
-    "FS/FS-md/HTML.md",
-    "FS/FS-md/Image Attributes.md",
-    "FS/FS-md/FS-md.md",
-    "FS/FS-md/CSS.md",
-    "FS/FS-md/CSS to HTML file link.md",
-    "FS/FS.md",
-    "FS/FS-md",
-    "FS",
-    "Attachments/Cardinality-Degree of Relationship-n-ary relationship.png",
-    "Attachments/Cardinality-Degree of Relationship-ternary relationship.png",
-    "Attachments/Cardinality-Degree of Relationship-Binary relationship.png",
-    "Attachments/Cardinality-Degree of Relationship-Unary.png",
-    "Attachments/Cardinality-Degree of Relationship-1.png",
-    "Attachments/Cardinality-Degree of Relationship.png",
     "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/4.9 Relational Database Design.md",
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Keys in DBMS.md",
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS and Design.md",
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Functional Requirement and Data Requirement.md",
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Entity-Relationship (ER) Model.md",
     "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Entity.md",
-    "Attachments/Entity Set.png",
-    "Attachments/Entity-Strong and Weak.png",
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Cardinality-Degree of Relationship-Participation Constraint.md",
+    "Attachments/Cardinality-Degree of Relationship-Participation Constraint-Partial.png",
+    "Attachments/Cardinality-Degree of Relationship-Participation Constraint-Total Part Sets.png",
+    "Attachments/Cardinality-Degree of Relationship-Participation Constraint-Total Part.png",
+    "Attachments/Cardinality-Degree of Relationship-M-N-1.png",
+    "Attachments/Cardinality-Degree of Relationship-M-N.png",
+    "Attachments/Cardinality-Degree of Relationship-M-1 Sets.png",
+    "Attachments/Cardinality-Degree of Relationship-M-1.png",
+    "Attachments/Cardinality-Degree of Relationship-1-M-sets.png",
+    "Attachments/Cardinality-Degree of Relationship1-M.png",
+    "Attachments/Cardinality-Degree of Relationship-1-1 in sets.png",
+    "Index.md",
+    "SAMPLE PASTE.md",
     "Template/Emoji/_Emoji.md",
     "Template/Emoji/Zzz (Sleep).md",
     "Template/Emoji/Writing Hand.md",
@@ -268,14 +270,26 @@
     "Template/Emoji/Warning Sign.md",
     "Template/Emoji/Up Pointing Index-hand.md",
     "Template/Emoji/Trophy (Achievement).md",
+    "Template/Emoji/Thumbs Up-hand.md",
+    "Template/Emoji/Thread (Concurrency).md",
+    "Template/Emoji/Test Tube (Experiment - Test).md",
+    "Template/Emoji/Sun with Face (Morning).md",
+    "Template/Emoji/Sun Behind Cloud.md",
+    "Template/Emoji/Spiral Calendar.md",
+    "Template/Emoji/Speech Balloon (Chat).md",
+    "Template/Emoji/Sparkles (Special - Highlight).md",
+    "Template/Emoji/Smiling Face.md",
+    "Template/Emoji/Smiling Face with Sunglasses.md",
     "Template/Emoji",
     "Template/Date",
     "Template/callout",
     "Template",
-    "Attachments/Types of Attributes-derived attr.png",
     "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md",
     "01-Units/01-Paper I",
     "01-Units/01-Paper I/04-DBMS and Design",
+    "01-Units",
+    "Unconfirmed 744675.crdownload",
+    "Unconfirmed 880179.crdownload",
     "Main/Study/First Sem/All Notes and Resources Combined/AC Notes/Untitled.canvas",
     "Main/Study/First Sem/All Notes and Resources Combined/Untitled.canvas",
     "Main/Study/First Sem/Subjects/Advanced Operating System (AOS)/Visual Connection.canvas"

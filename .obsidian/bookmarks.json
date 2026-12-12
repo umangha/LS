@@ -2,7 +2,6 @@
   "items": [
     {
       "type": "group",
-<<<<<<< HEAD
       "ctime": 1740060425677,
       "items": [
         {
@@ -128,15 +127,6 @@
             }
           ],
           "title": "\\\\Main"
-=======
-      "ctime": 1796102472813,
-      "items": [
-        {
-          "type": "group",
-          "ctime": 1796102472813,
-          "items": [],
-          "title": "Img"
->>>>>>> fbae0810cd2ec091eed289111563dc138b855190
         }
       ],
       "title": "sortspec"

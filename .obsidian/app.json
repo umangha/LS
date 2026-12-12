@@ -1,1 +1,11 @@
-{}
+{
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "current",
+  "attachmentFolderPath": "Attachments",
+  "newLinkFormat": "relative",
+  "useMarkdownLinks": true,
+  "readableLineLength": false,
+  "strictLineBreaks": false,
+  "showUnsupportedFiles": true,
+  "promptDelete": true
+}

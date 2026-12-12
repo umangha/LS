@@ -1,5 +1,5 @@
 {
-  "commitMessage": "msg: {{date}}",
+  "commitMessage": "msg\n{{date}}",
   "autoCommitMessage": "{{date}}\n{{numFiles}}",
   "commitMessageScript": "",
   "commitDateFormat": "YYYY-MM-DD HH:mm:ss",

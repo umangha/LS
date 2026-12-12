@@ -1,13 +1,3 @@
 {
-<<<<<<< HEAD
-  "cssTheme": "Obsidian gruvbox",
-  "enabledCssSnippets": [
-    "yujan-heading-BI-HR"
-  ],
   "showRibbon": true
-=======
-  "cssTheme": "Dark Moss",
-  "showRibbon": true,
-  "theme": "obsidian"
->>>>>>> fbae0810cd2ec091eed289111563dc138b855190
 }

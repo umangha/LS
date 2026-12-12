@@ -23,24 +23,8 @@
               "icon": "lucide-file",
               "title": "SAMPLE PASTE"
             }
-          },
-          {
-            "id": "0f6ec9221cc585d0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Cardinality-Degree of Relationship.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
-              "icon": "lucide-file",
-              "title": "Cardinality-Degree of Relationship"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -125,7 +109,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Cardinality-Degree of Relationship.md",
+                "file": "SAMPLE PASTE.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -140,8 +124,8 @@
             "state": {
               "type": "advanced-tables-toolbar",
               "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
+              "icon": "lucide-ghost",
+              "title": "advanced-tables-toolbar"
             }
           },
           {
@@ -191,9 +175,22 @@
               "icon": "links-coming-in",
               "title": "Backlinks"
             }
+          },
+          {
+            "id": "8ba424f57b1242d9",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -208,14 +205,21 @@
       "canvas:Create new canvas": false,
       "daily-notes:Open today's daily note": false,
       "command-palette:Open command palette": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
       "oz-clear-unused-images:Clear Unused Images": false,
       "obsidian-git:Open Git source control": false,
-      "omnisearch:Omnisearch": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false
+      "header-enhancer:Header Enhancer": false,
+      "vscode-editor:Create Code File": false
     }
   },
-  "active": "0f6ec9221cc585d0",
+  "active": "6c88a06d2c35cd18",
   "lastOpenFiles": [
+    "SAMPLE PASTE.md",
+    "02-Old Questions/Old Questions.md",
+    "01-Units/01-Units.md",
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS and Design.md",
+    "01-Units/01-Paper I/01-Paper I.md",
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Cardinality-Degree of Relationship.md",
     "Img/Nestings- HTML DOM.png",
     "Img",
     "INDEX.md",
@@ -237,10 +241,8 @@
     "Attachments/Cardinality-Degree of Relationship-1.png",
     "Attachments/Cardinality-Degree of Relationship.png",
     "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/4.9 Relational Database Design.md",
-    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS and Design.md",
     "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Entity.md",
     "Attachments/Entity Set.png",
-    "SAMPLE PASTE.md",
     "Attachments/Entity-Strong and Weak.png",
     "Template/Emoji/_Emoji.md",
     "Template/Emoji/Zzz (Sleep).md",
@@ -250,15 +252,11 @@
     "Template/Emoji/Up Pointing Index-hand.md",
     "Template/Emoji/Trophy (Achievement).md",
     "Template/Emoji/Thumbs Up-hand.md",
-    "Template/Emoji/Thread (Concurrency).md",
-    "Template/Emoji/Test Tube (Experiment - Test).md",
-    "Template/Emoji/Sun with Face (Morning).md",
     "Template/Emoji",
     "Template/Date",
     "Template/callout",
     "Template",
     "Attachments/Types of Attributes-derived attr.png",
-    "Attachments/Types of Attributes-multivalued attr.png",
     "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md",
     "01-Units/01-Paper I",
     "01-Units/01-Paper I/04-DBMS and Design",

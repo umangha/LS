@@ -1,21 +1,12 @@
 {
-<<<<<<< HEAD
-  "commitMessage": "M:\n{{date}}",
-  "autoCommitMessage": " Commit: {{date}}\nChanges : {{numFiles}} ",
-=======
-  "commitMessage": "Msg : \n{{date}}",
-  "autoCommitMessage": "Commit: {{date}}\nChanges : {{numFiles}} ",
->>>>>>> fbae0810cd2ec091eed289111563dc138b855190
+  "commitMessage": "msg: {{date}}",
+  "autoCommitMessage": "{{date}}\n{{numFiles}}",
   "commitMessageScript": "",
   "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
-  "autoSaveInterval": 1440,
+  "autoSaveInterval": 720,
   "autoPushInterval": 0,
   "autoPullInterval": 0,
-<<<<<<< HEAD
   "autoPullOnBoot": false,
-=======
-  "autoPullOnBoot": true,
->>>>>>> fbae0810cd2ec091eed289111563dc138b855190
   "gitTimeout": 120,
   "autoCommitGlobMode": "exclude",
   "autoCommitGlobs": "",
@@ -25,11 +16,7 @@
   "disablePopups": false,
   "showErrorNotices": true,
   "disablePopupsForNoChanges": false,
-<<<<<<< HEAD
   "listChangedFilesInMessageBody": false,
-=======
-  "listChangedFilesInMessageBody": true,
->>>>>>> fbae0810cd2ec091eed289111563dc138b855190
   "showStatusBar": true,
   "updateSubmodules": false,
   "syncMethod": "merge",
@@ -37,11 +24,7 @@
   "mergeStrategy": "none",
   "customMessageOnAutoBackup": false,
   "autoBackupAfterFileChange": false,
-<<<<<<< HEAD
-  "treeStructure": true,
-=======
   "treeStructure": false,
->>>>>>> fbae0810cd2ec091eed289111563dc138b855190
   "gitServerPasswordSecret": "",
   "refreshSourceControl": true,
   "basePath": "",
@@ -52,11 +35,7 @@
   "refreshSourceControlTimer": 7000,
   "showBranchStatusBar": true,
   "conflictResolutionMode": "both",
-<<<<<<< HEAD
-  "setLastSaveToLastCommit": true,
-=======
   "setLastSaveToLastCommit": false,
->>>>>>> fbae0810cd2ec091eed289111563dc138b855190
   "submoduleRecurseCheckout": false,
   "gitDir": "",
   "showFileMenu": true,
@@ -91,10 +70,6 @@
     },
     "textColorCss": "var(--text-muted)",
     "ignoreWhitespace": false,
-<<<<<<< HEAD
-    "gutterSpacingFallbackLength": 5,
-=======
->>>>>>> fbae0810cd2ec091eed289111563dc138b855190
     "lastShownAuthorDisplay": "initials",
     "lastShownDateTimeFormatOptions": "date"
   }

@@ -40,18 +40,13 @@
             }
           },
           {
-            "id": "a3fedafb327203ef",
+            "id": "a8c1f680d6f407db",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/4.9 Relational Database Design.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "4.9 Relational Database Design"
+              "title": "New tab"
             }
           }
         ],
@@ -140,7 +135,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/4.9 Relational Database Design.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -227,13 +221,16 @@
       "table-editor-obsidian:Advanced Tables Toolbar": false
     }
   },
-  "active": "a3fedafb327203ef",
+  "active": "a8c1f680d6f407db",
   "lastOpenFiles": [
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS and Design.md",
+    "01-Units/01-Paper I/01-Paper I.md",
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/04-DBMS-md.md",
+    "01-Units/Units.md",
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/4.9 Relational Database Design.md",
     "README.md",
     "Index.md",
     "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Keys in DBMS.md",
-    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/4.9 Relational Database Design.md",
-    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS and Design.md",
     "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Functional Requirement and Data Requirement.md",
     "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Entity-Relationship (ER) Model.md",
     "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Entity.md",
@@ -262,9 +259,6 @@
     "Template/Emoji/Sun with Face (Morning).md",
     "Template/Emoji/Sun Behind Cloud.md",
     "Template/Emoji/Spiral Calendar.md",
-    "Template/Emoji/Speech Balloon (Chat).md",
-    "Template/Emoji/Sparkles (Special - Highlight).md",
-    "Template/Emoji/Smiling Face.md",
     "Template/Emoji",
     "Template/Date",
     "Template/callout",

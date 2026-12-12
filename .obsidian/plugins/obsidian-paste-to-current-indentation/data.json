@@ -1,0 +1,11 @@
+{
+  "blockquotePrefix": "> ",
+  "mode": "Text",
+  "saveBase64EncodedFiles": false,
+  "saveFilesLocation": "/Images/Third_Sem_Images",
+  "saveFilesOverrideLocations": [],
+  "apiVersion": 5,
+  "escapeCharactersInBlockquotes": false,
+  "blockquoteEscapeCharactersRegex": "(==|<)",
+  "srcAttributeCopyRegex": ""
+}

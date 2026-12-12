@@ -1,0 +1,62 @@
+{
+  "cascadeColors": true,
+  "colorBackground": true,
+  "palette": [
+    {
+      "id": "kIWD3h_EN2PNtOaZ1CzVv",
+      "name": "Green",
+      "value": "#179b45"
+    },
+    {
+      "id": "oPEKFxIcBkjlCXUQtYX1Y",
+      "name": "Orange",
+      "value": "#f2740d"
+    },
+    {
+      "id": "nbBCa_0Xp-FJFh-hF_aRe",
+      "name": "Red",
+      "value": "#ff245b"
+    },
+    {
+      "id": "s8t1JHQ9egir9at-x1VuO",
+      "name": "Yellow",
+      "value": "#ffc342"
+    },
+    {
+      "id": "eGi4NHTv6H98pxf4Jqo6g",
+      "name": "Light Green",
+      "value": "#47ff4a"
+    },
+    {
+      "id": "2UCBJW6EDvR0wi7zf9KpA",
+      "name": "Light Blue",
+      "value": "#29f1ff"
+    }
+  ],
+  "fileColors": [
+    {
+      "path": "Main/Study/3-Third Semester",
+      "color": "oPEKFxIcBkjlCXUQtYX1Y"
+    },
+    {
+      "path": "Attachments",
+      "color": "oPEKFxIcBkjlCXUQtYX1Y"
+    },
+    {
+      "path": "md",
+      "color": "oPEKFxIcBkjlCXUQtYX1Y"
+    },
+    {
+      "path": "Attachments/Syllabus-pdf.pdf",
+      "color": "kIWD3h_EN2PNtOaZ1CzVv"
+    },
+    {
+      "path": "02-Old Questions",
+      "color": "kIWD3h_EN2PNtOaZ1CzVv"
+    },
+    {
+      "path": "01-Units/01-Paper I",
+      "color": "s8t1JHQ9egir9at-x1VuO"
+    }
+  ]
+}

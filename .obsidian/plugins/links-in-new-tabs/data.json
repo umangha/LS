@@ -1,0 +1,8 @@
+{
+  "enabled": true,
+  "defaultTarget": "tab",
+  "keepSameFileLinksInCurrentTab": true,
+  "reuseExistingTab": true,
+  "invertModClick": true,
+  "focusNewTab": true
+}

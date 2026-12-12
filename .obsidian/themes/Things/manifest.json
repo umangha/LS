@@ -1,0 +1,11 @@
+{
+  "name": "Things",
+<<<<<<< HEAD
+  "version": "2.1.20",
+=======
+  "version": "2.2.6",
+>>>>>>> fbae0810cd2ec091eed289111563dc138b855190
+  "minAppVersion": "1.0.0",
+  "author": "@colineckert",
+  "authorUrl": "https://twitter.com/colineckert"
+}

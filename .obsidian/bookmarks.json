@@ -1,0 +1,145 @@
+{
+  "items": [
+    {
+      "type": "group",
+<<<<<<< HEAD
+      "ctime": 1740060425677,
+      "items": [
+        {
+          "type": "group",
+          "ctime": 1740060425677,
+          "items": [
+            {
+              "type": "group",
+              "ctime": 1740060425677,
+              "items": [
+                {
+                  "type": "file",
+                  "ctime": 1786161832292,
+                  "path": "Main/Study/Study.md",
+                  "subpath": "#^-"
+                },
+                {
+                  "type": "file",
+                  "ctime": 1740061186908,
+                  "path": "Main/Study/Overview of Master.md",
+                  "subpath": "#^-"
+                },
+                {
+                  "type": "group",
+                  "ctime": 1773282952896,
+                  "items": [
+                    {
+                      "type": "file",
+                      "ctime": 1773282952897,
+                      "path": "Main/Study/3-Third Semester/3-Third Semester.md",
+                      "subpath": "#^-"
+                    },
+                    {
+                      "type": "group",
+                      "ctime": 1773283031103,
+                      "items": [
+                        {
+                          "type": "file",
+                          "ctime": 1773283031104,
+                          "path": "Main/Study/3-Third Semester/Image Processing and Pattern Recognition/Image Processing and Pattern Recognition.md",
+                          "subpath": "#^-"
+                        }
+                      ],
+                      "title": "Image Processing and Pattern Recognition"
+                    },
+                    {
+                      "type": "group",
+                      "ctime": 1773283555505,
+                      "items": [
+                        {
+                          "type": "file",
+                          "ctime": 1773283555505,
+                          "path": "Main/Study/3-Third Semester/Advanced Cyptography/Advanced Cyptography.md",
+                          "subpath": "#^-"
+                        }
+                      ],
+                      "title": "Advanced Cyptography"
+                    },
+                    {
+                      "type": "group",
+                      "ctime": 1775884289743,
+                      "items": [
+                        {
+                          "type": "file",
+                          "ctime": 1775884289743,
+                          "path": "Main/Study/3-Third Semester/Remote Sensing and GIS/Remote Sensing and GIS.md",
+                          "subpath": "#^-"
+                        }
+                      ],
+                      "title": "Remote Sensing and GIS"
+                    },
+                    {
+                      "type": "group",
+                      "ctime": 1775884725211,
+                      "items": [
+                        {
+                          "type": "file",
+                          "ctime": 1775884725211,
+                          "path": "Main/Study/3-Third Semester/Fuzzy Systems/Fuzzy Systems.md",
+                          "subpath": "#^-"
+                        },
+                        {
+                          "type": "group",
+                          "ctime": 1785234361167,
+                          "items": [
+                            {
+                              "type": "group",
+                              "ctime": 1785234361167,
+                              "items": [
+                                {
+                                  "type": "file",
+                                  "ctime": 1785234361168,
+                                  "path": "Main/Study/3-Third Semester/Fuzzy Systems/1-Units/FS-notes-md/FS-notes-md.md",
+                                  "subpath": "#^-"
+                                }
+                              ],
+                              "title": "\\\\FS-notes-md"
+                            }
+                          ],
+                          "title": "1-Units"
+                        }
+                      ],
+                      "title": "Fuzzy Systems"
+                    },
+                    {
+                      "type": "group",
+                      "ctime": 1777179672112,
+                      "items": [
+                        {
+                          "type": "file",
+                          "ctime": 1777179672112,
+                          "path": "Main/Study/3-Third Semester/Principles of Programming Languages/Principles of Programming Languages.md",
+                          "subpath": "#^-"
+                        }
+                      ],
+                      "title": "Principles of Programming Languages"
+                    }
+                  ],
+                  "title": "3-Third Semester"
+                }
+              ],
+              "title": "\\\\Study"
+            }
+          ],
+          "title": "\\\\Main"
+=======
+      "ctime": 1796102472813,
+      "items": [
+        {
+          "type": "group",
+          "ctime": 1796102472813,
+          "items": [],
+          "title": "Img"
+>>>>>>> fbae0810cd2ec091eed289111563dc138b855190
+        }
+      ],
+      "title": "sortspec"
+    }
+  ]
+}

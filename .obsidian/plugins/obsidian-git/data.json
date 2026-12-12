@@ -1,0 +1,101 @@
+{
+<<<<<<< HEAD
+  "commitMessage": "M:\n{{date}}",
+  "autoCommitMessage": " Commit: {{date}}\nChanges : {{numFiles}} ",
+=======
+  "commitMessage": "Msg : \n{{date}}",
+  "autoCommitMessage": "Commit: {{date}}\nChanges : {{numFiles}} ",
+>>>>>>> fbae0810cd2ec091eed289111563dc138b855190
+  "commitMessageScript": "",
+  "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
+  "autoSaveInterval": 1440,
+  "autoPushInterval": 0,
+  "autoPullInterval": 0,
+<<<<<<< HEAD
+  "autoPullOnBoot": false,
+=======
+  "autoPullOnBoot": true,
+>>>>>>> fbae0810cd2ec091eed289111563dc138b855190
+  "gitTimeout": 120,
+  "autoCommitGlobMode": "exclude",
+  "autoCommitGlobs": "",
+  "disablePush": false,
+  "pullBeforePush": true,
+  "squashCommitsBeforePush": false,
+  "disablePopups": false,
+  "showErrorNotices": true,
+  "disablePopupsForNoChanges": false,
+<<<<<<< HEAD
+  "listChangedFilesInMessageBody": false,
+=======
+  "listChangedFilesInMessageBody": true,
+>>>>>>> fbae0810cd2ec091eed289111563dc138b855190
+  "showStatusBar": true,
+  "updateSubmodules": false,
+  "syncMethod": "merge",
+  "rebaseAutoStash": "enabled",
+  "mergeStrategy": "none",
+  "customMessageOnAutoBackup": false,
+  "autoBackupAfterFileChange": false,
+<<<<<<< HEAD
+  "treeStructure": true,
+=======
+  "treeStructure": false,
+>>>>>>> fbae0810cd2ec091eed289111563dc138b855190
+  "gitServerPasswordSecret": "",
+  "refreshSourceControl": true,
+  "basePath": "",
+  "differentIntervalCommitAndPush": false,
+  "changedFilesInStatusBar": false,
+  "limitToVault": false,
+  "showedMobileNotice": true,
+  "refreshSourceControlTimer": 7000,
+  "showBranchStatusBar": true,
+  "conflictResolutionMode": "both",
+<<<<<<< HEAD
+  "setLastSaveToLastCommit": true,
+=======
+  "setLastSaveToLastCommit": false,
+>>>>>>> fbae0810cd2ec091eed289111563dc138b855190
+  "submoduleRecurseCheckout": false,
+  "gitDir": "",
+  "showFileMenu": true,
+  "authorInHistoryView": "hide",
+  "dateInHistoryView": false,
+  "diffStyle": "split",
+  "diffTimeout": 50,
+  "autoStageOnEmptyIndex": true,
+  "hunks": {
+    "showSigns": false,
+    "hunkCommands": false,
+    "statusBar": "disabled"
+  },
+  "lineAuthor": {
+    "show": false,
+    "followMovement": "inactive",
+    "authorDisplay": "initials",
+    "showCommitHash": false,
+    "dateTimeFormatOptions": "date",
+    "dateTimeFormatCustomString": "YYYY-MM-DD HH:mm",
+    "dateTimeTimezone": "viewer-local",
+    "coloringMaxAge": "1y",
+    "colorNew": {
+      "r": 255,
+      "g": 150,
+      "b": 150
+    },
+    "colorOld": {
+      "r": 120,
+      "g": 160,
+      "b": 255
+    },
+    "textColorCss": "var(--text-muted)",
+    "ignoreWhitespace": false,
+<<<<<<< HEAD
+    "gutterSpacingFallbackLength": 5,
+=======
+>>>>>>> fbae0810cd2ec091eed289111563dc138b855190
+    "lastShownAuthorDisplay": "initials",
+    "lastShownDateTimeFormatOptions": "date"
+  }
+}

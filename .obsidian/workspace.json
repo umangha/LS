@@ -1,0 +1,269 @@
+{
+  "main": {
+    "id": "2773f4f39a4fe055",
+    "type": "split",
+    "children": [
+      {
+        "id": "4284fdc55b8f796c",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6c88a06d2c35cd18",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "SAMPLE PASTE.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "SAMPLE PASTE"
+            }
+          },
+          {
+            "id": "0f6ec9221cc585d0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Cardinality-Degree of Relationship.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "Cardinality-Degree of Relationship"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "87d1d340f9580685",
+    "type": "split",
+    "children": [
+      {
+        "id": "cb2276583e9b96a6",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "71c075a01e4cfe4e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "ae08c81b587a1e91",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#advanced-cryptography",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "0ef77c2bfa5e61dd",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 264.5
+  },
+  "right": {
+    "id": "3097c2953960f235",
+    "type": "split",
+    "children": [
+      {
+        "id": "bd405d2af7fda4d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "09b920776c3dde42",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          },
+          {
+            "id": "b3ed38c5d7242a79",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Cardinality-Degree of Relationship.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "f9caf5e3afef5321",
+            "type": "leaf",
+            "state": {
+              "type": "advanced-tables-toolbar",
+              "state": {},
+              "icon": "spreadsheet",
+              "title": "Advanced Tables"
+            }
+          },
+          {
+            "id": "6bec933a337eb93c",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "18b26e390508f20d",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Entity.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "9f1f313a770c5be9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Entity.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 333.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "templates:Insert template": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "command-palette:Open command palette": false,
+      "oz-clear-unused-images:Clear Unused Images": false,
+      "obsidian-git:Open Git source control": false,
+      "omnisearch:Omnisearch": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false
+    }
+  },
+  "active": "0f6ec9221cc585d0",
+  "lastOpenFiles": [
+    "Img/Nestings- HTML DOM.png",
+    "Img",
+    "INDEX.md",
+    "FS/FS-md/Structure of HTML.md",
+    "FS/FS-md/Nesting.md",
+    "FS/FS-md/Input Attributes.md",
+    "FS/FS-md/HTML.md",
+    "FS/FS-md/Image Attributes.md",
+    "FS/FS-md/FS-md.md",
+    "FS/FS-md/CSS.md",
+    "FS/FS-md/CSS to HTML file link.md",
+    "FS/FS.md",
+    "FS/FS-md",
+    "FS",
+    "Attachments/Cardinality-Degree of Relationship-n-ary relationship.png",
+    "Attachments/Cardinality-Degree of Relationship-ternary relationship.png",
+    "Attachments/Cardinality-Degree of Relationship-Binary relationship.png",
+    "Attachments/Cardinality-Degree of Relationship-Unary.png",
+    "Attachments/Cardinality-Degree of Relationship-1.png",
+    "Attachments/Cardinality-Degree of Relationship.png",
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/4.9 Relational Database Design.md",
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS and Design.md",
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/Entity.md",
+    "Attachments/Entity Set.png",
+    "SAMPLE PASTE.md",
+    "Attachments/Entity-Strong and Weak.png",
+    "Template/Emoji/_Emoji.md",
+    "Template/Emoji/Zzz (Sleep).md",
+    "Template/Emoji/Writing Hand.md",
+    "Template/Emoji/Wrench (Fixing - Debugging).md",
+    "Template/Emoji/Warning Sign.md",
+    "Template/Emoji/Up Pointing Index-hand.md",
+    "Template/Emoji/Trophy (Achievement).md",
+    "Template/Emoji/Thumbs Up-hand.md",
+    "Template/Emoji/Thread (Concurrency).md",
+    "Template/Emoji/Test Tube (Experiment - Test).md",
+    "Template/Emoji/Sun with Face (Morning).md",
+    "Template/Emoji",
+    "Template/Date",
+    "Template/callout",
+    "Template",
+    "Attachments/Types of Attributes-derived attr.png",
+    "Attachments/Types of Attributes-multivalued attr.png",
+    "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md",
+    "01-Units/01-Paper I",
+    "01-Units/01-Paper I/04-DBMS and Design",
+    "Main/Study/First Sem/All Notes and Resources Combined/AC Notes/Untitled.canvas",
+    "Main/Study/First Sem/All Notes and Resources Combined/Untitled.canvas",
+    "Main/Study/First Sem/Subjects/Advanced Operating System (AOS)/Visual Connection.canvas"
+  ]
+}

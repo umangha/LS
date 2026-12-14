@@ -62,8 +62,10 @@ Minimal means no unnecessary attributes are included.
 
 From the previous example:
 
+```
 - Student_ID
 - Email
+```
 
 Both are candidate keys, assuming both are unique and non-null.
 

@@ -1,7 +1,8 @@
 {
-  "cssTheme": "Obsidian gruvbox",
+  "cssTheme": "Atom",
   "enabledCssSnippets": [
     "yujan-heading-BI-HR"
   ],
-  "showRibbon": true
+  "showRibbon": true,
+  "accentColor": "#277605"
 }

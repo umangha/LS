@@ -165,15 +165,6 @@
     }
   ],
   "editor:save-file": [],
-  "file-explorer:new-folder": [
-    {
-      "modifiers": [
-        "Mod",
-        "Shift"
-      ],
-      "key": "N"
-    }
-  ],
   "file-explorer:new-file-in-new-pane": [],
   "editor:fold-all": [
     {
@@ -295,6 +286,33 @@
         "Shift"
       ],
       "key": "H"
+    }
+  ],
+  "links-in-new-tabs:toggle": [
+    {
+      "modifiers": [
+        "Alt",
+        "Mod"
+      ],
+      "key": "N"
+    }
+  ],
+  "file-explorer:new-file": [],
+  "file-explorer:new-file-in-current-tab": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "N"
+    }
+  ],
+  "file-explorer:new-folder": [
+    {
+      "modifiers": [
+        "Mod",
+        "Shift"
+      ],
+      "key": "N"
     }
   ]
 }

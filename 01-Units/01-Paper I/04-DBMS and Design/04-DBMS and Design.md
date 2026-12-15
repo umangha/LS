@@ -5,6 +5,7 @@ tags:
   - paper-1
   - unit-4
   - DBMS
+status: In Progress
 ---
 ---
 ### Unit 4: Database Management System and Design
@@ -52,7 +53,7 @@ tags:
   - Candidate key
   - Alternate key
 
-- [ ] **4.10 Normalization and Functional Dependencies**
+- [ ] **[4.10 Normalization and Functional Dependencies](4.10%20Normalization%20and%20Functional%20Dependencies)**
 
   - First Normal Form (1NF)
   - Second Normal Form (2NF)

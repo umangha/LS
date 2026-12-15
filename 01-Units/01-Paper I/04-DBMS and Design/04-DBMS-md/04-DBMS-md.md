@@ -5,6 +5,7 @@
 - [Entity-Relationship (ER) Model](./Entity-Relationship%20(ER)%20Model.md)
 - [Entity](./Entity.md)
 - [ER Diagram-Example](./ER%20Diagram-Example.md)
+- [ER Mapping to DB](./ER%20Mapping%20to%20DB.md)
 - [Functional Requirement and Data Requirement](./Functional%20Requirement%20and%20Data%20Requirement.md)
 - [Keys in DBMS](./Keys%20in%20DBMS.md)
 - [Little more on the real world obj-concepts-things](./Little%20more%20on%20the%20real%20world%20obj-concepts-things.md)

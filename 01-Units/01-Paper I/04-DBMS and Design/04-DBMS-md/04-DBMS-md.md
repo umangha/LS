@@ -1,6 +1,7 @@
 %% Begin Waypoint %%
 - [04-DBMS-md](./04-DBMS-md.md)
 - [4.9 Relational Database Design](./4.9%20Relational%20Database%20Design.md)
+- [4.10 Normalization and Functional Dependencies](./4.10%20Normalization%20and%20Functional%20Dependencies.md)
 - [Cardinality-Degree of Relationship-Participation Constraint](./Cardinality-Degree%20of%20Relationship-Participation%20Constraint.md)
 - [Entity-Relationship (ER) Model](./Entity-Relationship%20(ER)%20Model.md)
 - [Entity](./Entity.md)

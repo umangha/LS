@@ -1,6 +1,4 @@
 ---
-aliases:
-  - Paper1, Unit4, DBMS
 tags:
   - paper-1
   - unit-4
@@ -53,7 +51,7 @@ status: In Progress
   - Candidate key
   - Alternate key
 
-- [ ] **[4.10 Normalization and Functional Dependencies](4.10%20Normalization%20and%20Functional%20Dependencies)**
+- [ ] **[4.10 Normalization and Functional Dependencies](04-DBMS-md/4.10%20Normalization%20and%20Functional%20Dependencies.md)**
 
   - First Normal Form (1NF)
   - Second Normal Form (2NF)

@@ -266,7 +266,8 @@
               "title": "Backlinks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -288,6 +289,7 @@
   },
   "active": "c0458e7e41d76c82",
   "lastOpenFiles": [
+    "Attachments/4.10 Normalization and Functional Dependencies.png",
     "01-Units/01-Paper I/04-DBMS and Design/04-DBMS and Design.md",
     "md/PLAN-2.md",
     "01-Units/01-Paper I/04-DBMS and Design/04-DBMS-md/4.10 Normalization and Functional Dependencies.md",
@@ -324,7 +326,6 @@
     "Template/Emoji/Warning Sign.md",
     "Template/Emoji/Up Pointing Index-hand.md",
     "Template/Emoji/Trophy (Achievement).md",
-    "Template/Emoji/Thumbs Up-hand.md",
     "Template/Emoji",
     "Template/Date",
     "Template/callout",
